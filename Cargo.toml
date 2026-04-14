@@ -8,4 +8,4 @@ edition = "2021"
 [dependencies]
 heapless = "0.7.16"
 itertools = "0.10.5"
-rand = { version = "0.8.5", features = ["small_rng"] }
+rand = { version = "0.9.3", features = ["small_rng"] }
